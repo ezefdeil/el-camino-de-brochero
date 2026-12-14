@@ -19,7 +19,7 @@ El navegador guarda una partida local por etapa si permite el almacenamiento. Mi
 
 ## Plaza de San Pedro
 
-El 16 de octubre de 2016 Francisco canonizó a siete beatos, entre ellos José Gabriel del Rosario Brochero. El epílogo alterna la plaza recreada en 3D y dos ilustraciones conmemorativas originales. La arquitectura, la multitud y la ubicación de las banderas son una interpretación visual. La narración es la voz contemporánea del juego. La cámara regresa a Traslasierra para el cierre.
+El 16 de octubre de 2016 Francisco canonizó a siete beatos, entre ellos José Gabriel del Rosario Brochero. El epílogo alterna la plaza recreada en 3D, un retrato de Francisco tomado en Filadelfia en 2015 y una ilustración conmemorativa. La arquitectura, la multitud y la ubicación de las banderas son una interpretación visual. La narración es la voz contemporánea del juego. La cámara regresa a Traslasierra para el cierre.
 
 - [Boletín de la Santa Sede](https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2016/10/16/santos.html)
 - [Galería oficial de la ceremonia](https://www.vatican.va/content/francesco/es/events/event.dir.html/content/vaticanevents/es/2016/10/16/canonizzazione.html). La galería conserva las fotos de la ceremonia. Los originales no se redistribuyen en esta edición.
