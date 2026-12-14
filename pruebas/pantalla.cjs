@@ -1,0 +1,36 @@
+const assert=require('node:assert/strict')
+;(async()=>{
+ const {b,p}=await require('./o.cjs')(393,754,true),errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ try{
+  const tap=async id=>p.locator('#'+id).tap({timeout:6000})
+  await p.evaluate(()=>{window.requestAnimationFrame=()=>{};muted=true;renderDt=1/60})
+  await p.locator('#pick').selectOption('4');await tap('begin');await tap('skip')
+  await p.evaluate(()=>{for(let j=0;j<160;j++)regionalTick(1/60)})
+  await tap('fast');assert(await p.evaluate(()=>!rush))
+  await p.evaluate(()=>{for(let j=0;j<6200&&!api.pilot?.wait;j++)regionalTick(1/60)})
+  await tap('sideB')
+  await p.evaluate(()=>{held.add('KeyW');for(let j=0;j<147;j++)regionalTick(1/60);pauseGame()})
+  assert(await p.evaluate(()=>api.pilot.branch===1&&api.pilot.active&&api.roadChoice==='Rodeo amplio'))
+  await tap('resume')
+  await p.evaluate(()=>{let d=JSON.parse(localStorage.getItem(storeKey));launch(d.chapter,d)})
+  assert(await p.evaluate(()=>api.pilot.branch===1&&api.pilot.active))
+  await p.evaluate(()=>{held.add('KeyW');for(let j=0;j<750&&!film;j++)regionalTick(1/60);held.clear()})
+  await tap('power')
+  await p.evaluate(()=>{for(let j=0;j<155&&!film&&api.step===1;j++)regionalTick(1/60);pauseGame()})
+  assert.equal(await p.evaluate(()=>api.step),2)
+  await tap('method');assert(await p.evaluate(()=>!guided))
+  await tap('method');assert(await p.evaluate(()=>guided))
+  await tap('resume')
+  await p.reload()
+  for(const [index,cue] of [['103',196],['104',204]]){
+   await p.evaluate(()=>{window.requestAnimationFrame=()=>{};muted=true})
+   await p.locator('#pick').selectOption(index);await tap('begin')
+   assert.equal(await p.evaluate(()=>film.seq[0][0]),cue)
+   await tap('skip');assert.equal(await p.evaluate(()=>chapter),index==='103'?4:12)
+   await p.reload()
+  }
+  assert.deepEqual(errors,[])
+  console.log('Pantalla táctil, aceleración, bifurcación, pausa, reanudación, cencerro y accesos directos OK')
+ }finally{await b.close()}
+})().catch(e=>{console.error(e);process.exit(1)})
