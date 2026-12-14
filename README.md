@@ -36,7 +36,12 @@ El recorrido reúne episodios documentados, entre ellos los viajes con ejercitan
 
 ## Código fuente
 
-[Descargar el proyecto completo](Brochero-GitHub.zip) para acceder a los scripts, audios, ilustraciones y pruebas.
+El código está en [camp/](camp/), los recursos en [docs/](docs/) y las pruebas en [pruebas/](pruebas/). Para obtener una copia, cloná el repositorio:
+
+```sh
+git clone https://github.com/ezefdeil/el-camino-de-brochero.git
+cd el-camino-de-brochero
+```
 
 ## Cómo está hecho
 
@@ -47,7 +52,7 @@ El recorrido reúne episodios documentados, entre ellos los viajes con ejercitan
 | Interfaz y mapa | HTML, CSS, Canvas 2D, Pointer Events y almacenamiento local. `obra.html` y `frame.js`. |
 | Sonido | Web Audio API y MP3. 215 pistas de voz sintética en español argentino, ambiente y efectos, cuatro temas instrumentales creados con Python, NumPy y FFmpeg. |
 | Compilación y pruebas | Node.js para generar las dos ediciones y Playwright con Chromium para recorrer la campaña y simular entradas táctiles. |
-| Publicación | GitHub Pages sirve el juego desde la raíz de este repositorio. El ZIP también contiene la edición web con sus recursos por separado. El juego se ejecuta en el dispositivo, sin cuenta ni servidor de lógica de juego. |
+| Publicación | GitHub Pages sirve el juego desde la raíz de este repositorio. La edición web con sus recursos por separado está en `docs/`. El juego se ejecuta en el dispositivo, sin cuenta ni servidor de lógica de juego. |
 
 ## Compilar y jugar sin conexión
 
