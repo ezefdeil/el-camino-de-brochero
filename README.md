@@ -2,7 +2,7 @@
 
 [**Jugar en el navegador**](https://ezefdeil.github.io/el-camino-de-brochero/) · [Guía de juego](GUIA.md) · [Fuentes y créditos](CREDITOS.md) · [Cómo colaborar](CONTRIBUTING.md) · [Licencia MIT](LICENSE)
 
-[![Brochero frente al templo de Villa del Tránsito. Abrir el juego](capturas/portada.jpg)](https://ezefdeil.github.io/el-camino-de-brochero/)
+[![Brochero frente al templo de Villa del Tránsito. Abrir el juego](portada.jpg)](https://ezefdeil.github.io/el-camino-de-brochero/)
 
 **¿Cómo se levanta una iglesia entre todo un pueblo?** En esta aventura en tercera persona acompañás a José Gabriel Brochero desde su primera misa hasta sus últimos años. Cruzás las sierras a lomo de mula, guiás a un grupo de vecinos hacia Córdoba y ayudás a construir el templo de Villa del Tránsito, hoy Villa Cura Brochero.
 
@@ -10,9 +10,9 @@ El proyecto nació en Traslasierra, Córdoba, Argentina. Vivo en Villa Cura Broc
 
 | Camino a Córdoba | El farol del atrio |
 | --- | --- |
-| ![Los vecinos siguen a la mula de Brochero por la sierra](capturas/travesia.jpg) | ![Brochero protege la llama durante una ráfaga](capturas/farol.jpg) |
+| ![Los vecinos siguen a la mula de Brochero por la sierra](travesia.jpg) | ![Brochero protege la llama durante una ráfaga](farol.jpg) |
 | **El arco del templo** | **La canonización en Roma** |
-| ![Una piedra suspendida sobre la cimbra de madera](capturas/arco.jpg) | ![Recreación en tres dimensiones de la plaza de San Pedro](capturas/roma.jpg) |
+| ![Una piedra suspendida sobre la cimbra de madera](arco.jpg) | ![Recreación en tres dimensiones de la plaza de San Pedro](roma.jpg) |
 
 ## Cómo jugar
 
@@ -34,16 +34,20 @@ La partida y la mezcla de sonido se guardan en el navegador cuando el dispositiv
 
 El recorrido reúne episodios documentados, entre ellos los viajes con ejercitantes, la colaboración de Madre Catalina y el cruce con Miguel Juárez Celman. Las conversaciones se escribieron para el juego. Las distancias y los tiempos se condensaron para que puedas intervenir en momentos clave. La [guía histórica](GUIA.md) identifica las recreaciones y enlaza las fuentes de cada episodio.
 
+## Código fuente
+
+[Descargar el proyecto completo](Brochero-GitHub.zip) para acceder a los scripts, audios, ilustraciones y pruebas.
+
 ## Cómo está hecho
 
 | Parte | Tecnología y archivos |
 | --- | --- |
-| Mundo y personajes | Three.js r170 sobre WebGL 2. Geometría, materiales, iluminación y animación articulada en [sculpt.js](camp/sculpt.js), [village.js](camp/village.js) y [temple.js](camp/temple.js). |
-| Mecánicas y escenas | JavaScript, simulación a pasos fijos y cámara en tercera persona. [oficios.js](camp/oficios.js), [sierras.js](camp/sierras.js), [director.js](camp/director.js) y [campaign.js](camp/campaign.js). |
-| Interfaz y mapa | HTML, CSS, Canvas 2D, Pointer Events y almacenamiento local. [obra.html](camp/obra.html) y [frame.js](camp/frame.js). |
+| Mundo y personajes | Three.js r170 sobre WebGL 2. Geometría, materiales, iluminación y animación articulada en `sculpt.js`, `village.js` y `temple.js`. |
+| Mecánicas y escenas | JavaScript, simulación a pasos fijos y cámara en tercera persona. `oficios.js`, `sierras.js`, `director.js` y `campaign.js`. |
+| Interfaz y mapa | HTML, CSS, Canvas 2D, Pointer Events y almacenamiento local. `obra.html` y `frame.js`. |
 | Sonido | Web Audio API y MP3. 215 pistas de voz sintética en español argentino, ambiente y efectos, cuatro temas instrumentales creados con Python, NumPy y FFmpeg. |
 | Compilación y pruebas | Node.js para generar las dos ediciones y Playwright con Chromium para recorrer la campaña y simular entradas táctiles. |
-| Publicación | GitHub Pages sirve [docs/index.html](docs/index.html) y sus recursos. El juego se ejecuta en el dispositivo, sin cuenta ni servidor de lógica de juego. |
+| Publicación | GitHub Pages sirve el juego desde la raíz de este repositorio. El ZIP también contiene la edición web con sus recursos por separado. El juego se ejecuta en el dispositivo, sin cuenta ni servidor de lógica de juego. |
 
 ## Compilar y jugar sin conexión
 
