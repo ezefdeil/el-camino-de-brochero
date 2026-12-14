@@ -1,0 +1,8 @@
+node_modules/
+outputs/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+.env*
